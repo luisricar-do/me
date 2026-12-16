@@ -13,6 +13,14 @@ import puppeteer from "puppeteer-core"
 
 export const OG_PAGES = [
   {
+    // A imagem da home, a que aparece quando alguém compartilha luisr.com.br
+    path: "",
+    out: "public/og-image.png",
+    label: "Arquitetura · Desenvolvimento · IA",
+    title: "Sistemas que escalam, <em>com agentes de IA.</em>",
+    sub: "Arquitetura, desenvolvimento, monitoramento e gestão de times, com agentes em cada etapa.",
+  },
+  {
     path: "projetos",
     label: "Projetos",
     title: "O que eu <em>construí.</em>",
@@ -46,7 +54,7 @@ export const OG_PAGES = [
     path: "contato",
     label: "Contato",
     title: "Me conta o que você <em>precisa.</em>",
-    sub: "Governança, IA, palestra, mentoria ou uma oportunidade.",
+    sub: "Arquitetura, IA, palestra, mentoria ou uma oportunidade.",
   },
   {
     path: "eduflow",
@@ -93,7 +101,7 @@ function html(page) {
 <p class="label">${page.label}</p>
 <h1>${page.title}</h1>
 <p class="sub">${page.sub}</p>
-<p class="url">luisr.com.br/${page.path}</p>
+<p class="url">luisr.com.br${page.path ? `/${page.path}` : ""}</p>
 </body></html>`
 }
 
@@ -103,17 +111,19 @@ async function main() {
   // A página vai para um arquivo local para poder carregar as fontes do node_modules
   const scratch = resolve("node_modules/.cache/og")
   mkdirSync(scratch, { recursive: true })
-  const browser = await puppeteer.launch({ executablePath: CHROME, args: ["--allow-file-access-from-files"] })
+  const browser = await puppeteer.launch({ executablePath: CHROME, args: ["--allow-file-access-from-files", "--no-sandbox"] })
   try {
     const page = await browser.newPage()
     await page.setViewport({ width: 1200, height: 630 })
     for (const item of OG_PAGES) {
-      const file = resolve(scratch, `${item.path}.html`)
+      const name = item.path || "home"
+      const out = item.out ?? `public/og/${item.path}.png`
+      const file = resolve(scratch, `${name}.html`)
       writeFileSync(file, html(item))
       await page.goto(pathToFileURL(file).href, { waitUntil: "load" })
       await page.evaluate(() => document.fonts.ready)
-      await page.screenshot({ path: resolve(`public/og/${item.path}.png`) })
-      console.log(`og: public/og/${item.path}.png`)
+      await page.screenshot({ path: resolve(out) })
+      console.log(`og: ${out}`)
     }
   } finally {
     await browser.close()
