@@ -361,6 +361,11 @@ section[id] {
   animation: fade-in 0.24s ease-out both;
 }
 
+.tour-spot {
+  transition: left 0.3s cubic-bezier(0.22, 1, 0.36, 1), top 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.3s cubic-bezier(0.22, 1, 0.36, 1), height 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 .desk-pop {
   animation: desk-pop 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
 }

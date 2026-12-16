@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react"
 import { Link, useLocation, useNavigate } from "react-router-dom"
-import { Moon, Search, Sun, X } from "lucide-react"
+import { CircleHelp, Moon, Search, Sun } from "lucide-react"
 import { Mark } from "../ui/Mark"
 import { Window } from "./Window"
 import { Shell } from "./Shell"
@@ -8,6 +8,7 @@ import { StatusMenu } from "./StatusMenu"
 import { Wallpaper } from "./Wallpaper"
 import { Widgets } from "./Widgets"
 import { Boot, ContextMenu, Screensaver, Toast } from "./Overlays"
+import { Tour } from "./Tour"
 import { APP, APPS, appForPath } from "./apps"
 import { site } from "../../data/site"
 import { publications } from "../../data/publications"
@@ -34,7 +35,8 @@ const DESK_APPS = [APP.arquivos, ...CONTENT_APPS]
 
 const MENU_BAR = 36
 const DOCK = 92
-const HINT_KEY = "desktop-hint-seen"
+// Chave nova: quem só viu a dica antiga também ganha o tour uma vez
+const HINT_KEY = "desktop-tour-seen"
 const BOOT_KEY = "desktop-booted"
 const TOAST_KEY = "desktop-toast"
 const IDLE_MS = 120_000
@@ -195,10 +197,9 @@ export function DesktopScreen() {
   const launch = useCallback(
     (id) => {
       if (!APP[id]) return
-      dismissHint()
       setWins((current) => bring(current, id, getLayout()))
     },
-    [dismissHint]
+    []
   )
 
   const patch = useCallback((id, changes) => {
@@ -370,16 +371,16 @@ export function DesktopScreen() {
     return () => window.removeEventListener("keydown", onKey)
   }, [focusedId, wins, patch, snap, restore, launch, tileAll])
 
-  // Notificação: uma por sessão, logo depois do boot
+  // Notificação: uma por sessão, logo depois do boot e do tour
   const closeToast = useCallback(() => setToast(false), [])
   useEffect(() => {
-    if (booting || !latestPaper || seenThisSession(TOAST_KEY)) return
+    if (booting || hint || !latestPaper || seenThisSession(TOAST_KEY)) return
     const id = setTimeout(() => {
       markSeenThisSession(TOAST_KEY)
       setToast(true)
     }, 1400)
     return () => clearTimeout(id)
-  }, [booting])
+  }, [booting, hint])
 
   // Proteção de tela depois de um tempo sem mexer em nada
   useEffect(() => {
@@ -422,6 +423,7 @@ export function DesktopScreen() {
     { label: theme === "dark" ? "Tema claro" : "Tema escuro", onClick: toggle },
     { label: "Proteção de tela", onClick: () => setSaver(true) },
     { separator: true },
+    { label: "Como navegar no site", onClick: () => setHint(true) },
     { label: "Versão simples", onClick: () => navigate(SIMPLE_BASE) },
   ]
 
@@ -454,8 +456,18 @@ export function DesktopScreen() {
         {focusedApp && <span className="px-2 text-ink-soft">{focusedApp.title}</span>}
 
         <div className="ml-auto flex items-center gap-1">
+          <button
+            type="button"
+            onClick={() => setHint(true)}
+            title="Um tour rápido de como usar o site"
+            className="flex items-center gap-1.5 rounded-md px-2 py-1 text-ink-soft transition-colors hover:bg-line-soft hover:text-ink"
+          >
+            <CircleHelp size={14} />
+            Como navegar
+          </button>
           <Link
             to={SIMPLE_BASE}
+            data-tour="simple"
             title="Ler tudo numa página só, rolando"
             className="rounded-md px-2 py-1 text-ink-soft transition-colors hover:bg-line-soft hover:text-ink"
           >
@@ -464,6 +476,7 @@ export function DesktopScreen() {
           <button
             type="button"
             onClick={openCommandPalette}
+            data-tour="search"
             aria-label="Buscar no site"
             title="Buscar no site (⌘K)"
             className="grid h-7 w-8 place-items-center rounded-md text-ink-soft transition-colors hover:bg-line-soft"
@@ -482,6 +495,7 @@ export function DesktopScreen() {
           <button
             type="button"
             onClick={() => launch("contato")}
+            data-tour="contact"
             className="ml-1 rounded-full bg-accent px-3 py-1 text-[12.5px] font-medium text-accent-ink transition-opacity hover:opacity-90"
           >
             Fale comigo
@@ -529,7 +543,7 @@ export function DesktopScreen() {
         <Widgets onLaunch={launch} />
 
         <nav aria-label="Atalhos" data-desk-item className="absolute bottom-3 left-3 top-3">
-          <ul className="flex h-full flex-col flex-wrap content-start gap-1">
+          <ul data-tour="desk" className="flex h-full flex-col flex-wrap content-start gap-1">
             {DESK_APPS.map((app) => (
               <li key={app.id}>
                 <DeskIcon app={app} onClick={() => launch(app.id)} />
@@ -588,32 +602,11 @@ export function DesktopScreen() {
         })}
       </main>
 
-      {hint && !booting && (
-        <div
-          role="status"
-          className="desk-pop absolute bottom-[104px] left-1/2 z-[1002] flex w-[min(28rem,calc(100vw-2rem))] -translate-x-1/2 items-start gap-3 rounded-xl border border-line bg-surface p-4 shadow-[var(--shadow-card)]"
-        >
-          <div className="min-w-0 flex-1 text-sm">
-            <p className="font-medium text-ink">Este site funciona como um computador.</p>
-            <p className="mt-1 text-pretty text-muted">
-              Clique nos ícones para abrir cada parte. Arraste uma janela até a borda para
-              encaixar, puxe os cantos para redimensionar e use o botão direito na mesa para
-              trocar o papel de parede.
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={dismissHint}
-            aria-label="Fechar dica"
-            className="grid h-7 w-7 shrink-0 place-items-center rounded-md text-muted transition-colors hover:bg-line-soft hover:text-ink"
-          >
-            <X size={15} />
-          </button>
-          <span
-            aria-hidden
-            className="absolute -bottom-[7px] left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-line bg-surface"
-          />
-        </div>
+      {hint && !booting && !saver && (
+        <Tour onClose={dismissHint} onSimple={() => {
+          dismissHint()
+          navigate(SIMPLE_BASE)
+        }} />
       )}
 
       {/* Dock */}
@@ -622,7 +615,7 @@ export function DesktopScreen() {
         data-desk-item
         className="absolute bottom-3 left-1/2 z-[1000] max-w-[calc(100vw-1rem)] -translate-x-1/2"
       >
-        <ul className="flex items-end gap-1.5 rounded-2xl border border-line bg-surface/70 px-2.5 pb-2 pt-2.5 shadow-[var(--shadow-card)] backdrop-blur-xl">
+        <ul data-tour="dock" className="flex items-end gap-1.5 rounded-2xl border border-line bg-surface/70 px-2.5 pb-2 pt-2.5 shadow-[var(--shadow-card)] backdrop-blur-xl">
           {DOCK_APPS.map((app) => (
             <DockItem
               key={app.id}

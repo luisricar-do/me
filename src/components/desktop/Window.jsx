@@ -150,6 +150,7 @@ export function Window({
       } ${focused ? "border-line" : "border-line-soft"}`}
     >
       <header
+        data-tour={focused ? "window" : undefined}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
