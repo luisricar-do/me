@@ -1,23 +1,29 @@
-# LinkedIn: governança e IA que rodam em produção
+# LinkedIn: sistemas que escalam, com agentes de IA
 
 O LinkedIn, o site e o GitHub contam a mesma história com a mesma frase:
-**"Governança e IA que rodam em produção, não só no PDF."** Ela está na capa,
-no título e no topo do site. Em inglês: "Governance and AI that run in
-production, not just on paper."
+**"Sistemas que escalam, com agentes de IA em cada etapa."** Ela está na capa,
+no título e no topo do site. Em inglês: "Systems that scale, with AI agents at
+every step."
 
-A lógica é a mesma do site (PR #11): o resultado vem primeiro, o engenheiro é
-a base ("sou engenheiro antes de ser gestor"), os problemas aparecem do jeito
-que a empresa fala e a prova vem em número.
+A virada de 16/12/2026: governança sai da manchete. O que eu faço é
+desenvolver, desenhar arquitetura, monitorar e liderar time, com agentes de IA
+em cada etapa. A governança continua, mas como garantia ("cada agente tem
+limite e dono"), com nome próprio: a Régua de autonomia. É o mesmo movimento
+de quem é referência em IA aplicada (Hamel Husain com "evals", por exemplo):
+o rigor vira método com nome, não manchete.
 
-"Rodar" continua sendo a palavra da marca. A frase anterior, "Do código ao
-processo, eu faço rodar", ficou de 13/11 a 16/11/2026, e antes dela era
-"Transformo burocracia em sistema que roda".
+Base de formação: Sistemas de Informação (UNIFEI). Por isso o texto diz "dev",
+nunca "engenheiro".
+
+Frases anteriores: "Governança e IA que rodam em produção, não só no PDF"
+(17/11 a 16/12/2026), "Do código ao processo, eu faço rodar" (13/11 a
+16/11/2026) e "Transformo burocracia em sistema que roda".
 
 A meta de longo prazo é liderança técnica (CTO). Por isso o LinkedIn não copia
 o tom de venda do site: mostra escopo de liderança e decisões, e termina em
 "me chama para conversar", sem oferecer serviço avulso.
 
-Situação: proposta de 17/11/2026, ainda não aplicada no LinkedIn.
+Situação: proposta de 16/12/2026, ainda não aplicada no LinkedIn.
 
 ---
 
@@ -26,49 +32,49 @@ Situação: proposta de 17/11/2026, ainda não aplicada no LinkedIn.
 `brand/linkedin/cover.png` (3168×792, ou seja, 1584×396 em 2x). O código-fonte
 está em `brand/linkedin/src/cover.html`. Para regerar: `npm run brand -- linkedin`.
 
-Rótulo "Arquitetura · Governança · IA" e o título em três linhas, a 64px
+Rótulo "Arquitetura · Desenvolvimento · IA" e o título em três linhas, a 64px
 (fica ~15px no app do celular).
 
 ## 2. Título (headline)
 
-> Gerente de Governança de TI e IA e DPO na Tech for Humans | Governança e IA que rodam em produção, não só no PDF | Arquitetura de aplicações | Mestrando em IA na UNIFEI
+> Arquitetura, desenvolvimento e agentes de IA | Gerente de Governança de TI e IA na Tech for Humans | Sistemas que escalam, com agentes de IA em cada etapa | Mestrando em IA na UNIFEI
 
 Em inglês:
 
-> IT & AI Governance Manager and DPO at Tech for Humans | Governance and AI that run in production, not just on paper | Application architecture | AI Master's student at UNIFEI
+> Architecture, software development and AI agents | IT & AI Governance Manager at Tech for Humans | Systems that scale, with AI agents at every step | AI Master's student at UNIFEI
 
-O cargo vem primeiro porque é o que recrutador e busca leem. "Arquitetura de
-aplicações" entra no título para o lado técnico aparecer na busca.
+O que eu faço vem antes do cargo, porque o cargo puxa a leitura para
+governança. O cargo continua no título para a busca de recrutador achar.
 
 ## 3. Sobre
 
-> Governança e IA que rodam em produção, não só no PDF.
+> Sistemas que escalam, com agentes de IA em cada etapa.
 >
-> Sou engenheiro antes de ser gestor. Desenho a arquitetura, entro no código e coloco LGPD, ISO 27001 e IA dentro da esteira de desenvolvimento. A conformidade vira rotina do time, e a IA só entra onde alguém responde pelo resultado.
+> Sou dev antes de ser gestor. Desenho a arquitetura, escrevo código, monitoro o que vai pro ar e lidero o time que mantém tudo de pé. Agentes de IA trabalham junto em cada etapa, e cada um tem limite de autonomia e alguém respondendo pelo que ele entrega.
 >
-> Os problemas que eu mais resolvo:
-> • Sistema que cresceu sem desenho e cada mudança quebra outra coisa. Mapeio o que existe e desenho a arquitetura do próximo passo: integrações, serviços, filas e dados.
-> • Auditoria chegando e as evidências espalhadas em planilha. LGPD, ISO 27001 e ISO 27701 viram processo e ferramenta dentro da esteira.
-> • Todo mundo quer IA, mas ninguém sabe onde ela pode decidir sozinha. Decido tarefa por tarefa até onde ela vai, com um controle amarrado em cada saída.
-> • Conta da nuvem subindo e deploy dependendo de uma pessoa. Fundei a área de DevOps da empresa e hoje respondo também pelo FinOps.
+> O que eu mais faço:
+> • Arquitetura. Sistema que cresceu sem desenho e cada mudança quebra outra coisa. Mapeio o que existe e desenho o próximo passo pensando em escala: serviços, filas, dados e integrações.
+> • Desenvolvimento com agentes. Revisão de PR, testes, refactor e documentação com skills e MCP. Segurança, LGPD e ISO 27001 já estão na esteira, então acelerar não vira risco.
+> • Monitoramento e operação. Fundei a área de DevOps da empresa: CI/CD, observabilidade, alerta com contexto e o custo de nuvem (FinOps).
+> • Gestão. Lidero um time de 8 pessoas. Agentes preparam a daily, cobram pendência e fecham a semana, e o time gasta o tempo decidindo.
 >
-> Cheguei aqui meio por acidente. Em 2021 ganhei um hackathon que pedia praticamente o meu TCC do técnico, e o prêmio era um estágio na Tech for Humans. Fui dev fullstack, topei DevOps sem saber DevOps, montei a área do zero e virei DPO no caminho. Hoje lidero um time de 8 pessoas em cloud, segurança e processos.
+> Cheguei aqui meio por acidente. Em 2021 ganhei um hackathon que pedia praticamente o meu TCC do técnico, e o prêmio era um estágio na Tech for Humans. Fui dev fullstack, topei DevOps sem saber DevOps, montei a área do zero e virei DPO no caminho. Sou formado em Sistemas de Informação e faço mestrado em IA na UNIFEI.
 >
-> O que dá para conferir: o Streamline, que nasceu do meu TCC, virou a plataforma oficial da empresa, roda mais de 50 processos e é open source. A Régua de autonomia, que levei pro HackTown 2026, diz em seis perguntas quanta autonomia a IA pode ter numa tarefa. E no mestrado em IA na UNIFEI já são dois artigos no IEEE IISA, pesquisando quando a IA ensina e quando ela só responde.
+> O que dá para conferir: o Streamline, que nasceu do meu TCC, virou a plataforma oficial da empresa, roda mais de 50 processos e é open source. A Régua de autonomia, que levei pro HackTown 2026, diz em seis perguntas quanta autonomia um agente pode ter numa tarefa. E no mestrado já são dois artigos no IEEE IISA.
 >
 > Escrevo a Big Rick no Substack, explicando IA sem jargão. O resto está em luisr.com.br.
 >
-> Se você quer conversar sobre arquitetura, governança ou IA, me chama.
+> Se você quer conversar sobre arquitetura, desenvolvimento ou agentes de IA, me chama.
 
 ## 4. Experiência: Gerente de Governança de TI e IA (atual)
 
-> Lidero a governança de tecnologia e IA da empresa e sou o DPO. São quatro frentes, com um time de 8 pessoas: DevOps e cloud, segurança e compliance, processos e inovação.
+> Lidero um time de 8 pessoas em quatro frentes: DevOps e cloud, segurança e compliance, processos e inovação. Também sou o DPO.
 >
 > Na prática:
 > • Desenho e valido a arquitetura das aplicações novas antes de irem pro ar.
-> • Coloco IA em produção com limite de autonomia e alguém respondendo por cada saída. A Régua de autonomia nasceu daqui.
+> • Coloco agentes de IA no desenvolvimento, na operação e na gestão do time, cada um com limite de autonomia e um responsável. A Régua de autonomia nasceu daqui.
+> • Cuido de monitoramento, deploy e custo de nuvem (FinOps).
 > • LGPD, ISO 27001 e ISO 27701 entram na esteira como processo e ferramenta.
-> • Respondo pelo custo de nuvem e tecnologia da empresa (FinOps).
 
 **Falta você completar:** um ou dois números deixam isso muito mais forte para
 quem contrata liderança. Por exemplo: quanto o FinOps economizou, quais
@@ -77,11 +83,11 @@ produção. Não coloquei nenhum número que não esteja publicado no site.
 
 ## 5. Competências principais
 
-**Arquitetura de software • Governança de TI • IA generativa • LGPD • Liderança de equipe**
+**Arquitetura de software • Desenvolvimento de software • Agentes de IA • Observabilidade • Liderança de equipe**
 
-"Arquitetura de software" entra no lugar de "DevOps" para o lado técnico
-aparecer entre as cinco primeiras. DevOps e Azure continuam nas experiências e
-na lista completa de competências.
+As cinco são as quatro frentes técnicas mais a liderança. Governança de TI,
+LGPD, DevOps e Azure saem do topo, mas continuam nas experiências e na lista
+completa de competências.
 
 ## 6. Em destaque
 

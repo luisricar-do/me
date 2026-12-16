@@ -29,9 +29,9 @@ const SECTIONS = [
 const FILES = {
   "me.txt": () => [
     { kind: "accent", text: "# whoami" },
-    { kind: "out", text: "engenheiro que faz a governança rodar" },
+    { kind: "out", text: "dev que constrói sistemas com agentes de IA" },
     { kind: "muted", text: `${site.role} · ${site.company}` },
-    { kind: "muted", text: "arquitetura, governança e IA com limite" },
+    { kind: "muted", text: "arquitetura, desenvolvimento, monitoramento e gestão" },
     { kind: "muted", text: `escrevo em ${site.substack}` },
   ],
   "palestras.md": () =>
@@ -120,9 +120,9 @@ export function runCommand(raw) {
       return {
         lines: [
           { kind: "out", text: site.name },
-          { kind: "accent", text: "técnico que faz a governança rodar" },
+          { kind: "accent", text: "dev que constrói sistemas com agentes de IA" },
           { kind: "muted", text: `${site.role} · ${site.company}, há ${about.yearsAtCompany} anos.` },
-          { kind: "muted", text: "Transformo burocracia em ferramenta e processo que rodam." },
+          { kind: "muted", text: "Desenho, construo e monitoro sistemas. Agentes de IA em cada etapa, cada um com dono." },
           { kind: "muted", text: "cat projetos.md mostra o que eu construí." },
         ],
       }

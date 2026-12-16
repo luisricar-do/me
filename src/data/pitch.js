@@ -6,10 +6,10 @@ import { about } from "./about"
  * leem daqui, então a promessa é uma só nas duas.
  */
 export const pitch = {
-  headlineLead: "Governança e IA que rodam em produção,",
-  headlineAccent: "não só no PDF.",
-  lead: "Sou engenheiro antes de ser gestor. Desenho a arquitetura, entro no código e coloco LGPD, ISO 27001 e IA dentro da esteira de desenvolvimento. A conformidade vira rotina do time, e a IA só entra onde alguém responde pelo resultado.",
-  primaryCta: "Conversar sobre o seu caso",
+  headlineLead: "Sistemas que escalam,",
+  headlineAccent: "com agentes de IA em cada etapa.",
+  lead: "Sou dev antes de ser gestor. Desenho a arquitetura, escrevo código, monitoro o que vai pro ar e lidero o time que mantém tudo de pé. Agentes de IA trabalham junto em cada etapa, e cada um tem limite de autonomia e alguém respondendo pelo que ele entrega.",
+  primaryCta: "Conversar sobre o seu sistema",
   secondaryCta: "Ver como eu trabalho",
 }
 
@@ -25,17 +25,17 @@ export const metrics = [
 export const method = [
   {
     step: "01",
-    title: "Entender o problema",
-    body: "Antes de propor ferramenta, eu entro no código, no processo e na planilha. Quase sempre o problema não é o que parecia na primeira reunião.",
+    title: "Entender o sistema",
+    body: "Antes de propor qualquer coisa, eu entro no código, nos logs e no processo. Agente ajuda a ler o legado rápido, mas quase sempre o problema não é o que parecia na primeira reunião.",
   },
   {
     step: "02",
     title: "Desenhar e construir",
-    body: "Arquitetura, controle e automação saem juntos. A IA entra até onde a régua de autonomia deixa, com um controle amarrado em cada saída.",
+    body: "Arquitetura, código e automação saem juntos. Cada agente passa pela Régua de autonomia: seis perguntas dizem até onde ele vai sozinho e onde uma pessoa assina.",
   },
   {
     step: "03",
-    title: "Deixar rodando",
-    body: "Fica no fluxo do time, com a evidência saindo sozinha e uma métrica para saber se melhorou. Se depende de mim para funcionar, não terminou.",
+    title: "Colocar no ar e acompanhar",
+    body: "Deploy padronizado, monitoramento e alerta que já chega com contexto pra quem resolve. E uma métrica pra saber se melhorou. Se depende de mim para funcionar, não terminou.",
   },
 ]

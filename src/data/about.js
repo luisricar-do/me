@@ -16,10 +16,10 @@ export const proof = ["HackTown 2026", "JobShop UNIFEI", "IEEE IISA 2025 e 2026"
 export const about = {
   yearsAtCompany: yearsSince(START_AT_COMPANY),
   stack: [
-    { area: "Engenharia", items: ["React", "TypeScript", "Node.js", "PostgreSQL", "Redis", "APIs e integrações"] },
-    { area: "IA", items: ["LLMs", "Agentes e MCP", "IA aplicada à engenharia", "Régua de autonomia"] },
-    { area: "Cloud", items: ["AWS", "Azure"] },
-    { area: "DevOps", items: ["CI/CD", "Microsserviços", "Observabilidade"] },
-    { area: "Governança", items: ["Governança de TI", "Segurança da informação", "ISO 27001 e 27701", "LGPD", "DPO", "FinOps"] },
+    { area: "Código", items: ["React", "TypeScript", "Node.js", "PostgreSQL", "Redis", "APIs e integrações"] },
+    { area: "Arquitetura", items: ["Microsserviços", "Filas e eventos", "Integrações", "AWS", "Azure"] },
+    { area: "IA", items: ["Agentes", "MCP e skills", "LLMs", "Régua de autonomia"] },
+    { area: "Operação", items: ["CI/CD", "Observabilidade", "Alertas", "FinOps"] },
+    { area: "Gestão", items: ["Time de 8 pessoas", "Rituais com agentes", "Segurança, LGPD e ISO 27001", "DPO"] },
   ],
 }

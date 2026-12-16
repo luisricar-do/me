@@ -1,10 +1,10 @@
-<a href="https://luisr.com.br"><img src="banner.png" alt="Luis Ricardo Santos. Transformo burocracia em sistema que roda." width="100%"></a>
+<a href="https://luisr.com.br"><img src="banner.png" alt="Luis Ricardo Santos. Sistemas que escalam, com agentes de IA." width="100%"></a>
 
 Entrei em tecnologia sem querer. Me matriculei no técnico achando que era Eletrônica e descobri no primeiro dia que a vaga era de Informática. Fiquei.
 
-Em 2021 um hackathon pediu praticamente o meu TCC: chat, WebSocket, Node e React. A gente ganhou, e o prêmio era um estágio na [Tech for Humans](https://github.com/tech4humans-brasil). Hoje sou Gerente de Governança de TI e IA lá, com um time de 8 pessoas. No caminho escrevi muito código fullstack, fundei a área de DevOps e virei DPO.
+Em 2021 um hackathon pediu praticamente o meu TCC: chat, WebSocket, Node e React. A gente ganhou, e o prêmio era um estágio na [Tech for Humans](https://github.com/tech4humans-brasil). Hoje lidero lá um time de 8 pessoas em cloud, segurança e processos. No caminho escrevi muito código fullstack, fundei a área de DevOps, montei monitoramento e deploy do zero e virei DPO.
 
-A pergunta que mais me ocupa agora é onde a IA acelera o time e onde ela não deve entrar.
+O que eu faço agora: desenho arquitetura que aguenta crescer, escrevo código e coloco agentes de IA em cada etapa, do PR ao alerta. Cada agente tem limite de autonomia e alguém respondendo por ele.
 
 ### No que eu tô mexendo
 

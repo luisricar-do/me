@@ -15,7 +15,7 @@ const ORIGIN = "https://luisr.com.br"
 const SIMPLE = {
   title: "Luis Ricardo Santos | Versão simples",
   description:
-    "Luis Ricardo Santos, Gerente de Governança de TI e IA e DPO. Tudo numa página só: projetos, atuação, palestras, trajetória e contato.",
+    "Luis Ricardo Santos: sistemas, arquitetura e agentes de IA. Tudo numa página só: projetos, atuação, palestras, trajetória e contato.",
 }
 
 const ROUTES = [
@@ -25,7 +25,7 @@ const ROUTES = [
     canonical: "",
     title: "Sobre mim · Luis Ricardo Santos",
     description:
-      "Quem sou e o que eu faço: governança de TI e IA, ferramentas e processos, cloud e DevOps, palestras e mentoria.",
+      "Quem sou e o que eu faço: arquitetura, desenvolvimento, monitoramento e gestão de times, com agentes de IA em cada etapa.",
   },
   {
     path: "projetos",
@@ -35,7 +35,7 @@ const ROUTES = [
   {
     path: "palestras",
     title: "Palestras · Luis Ricardo Santos",
-    description: "Onde já falei e sobre o quê: IA na engenharia, governança e carreira em tecnologia.",
+    description: "Onde já falei e sobre o quê: IA no desenvolvimento, autonomia de agentes e carreira em tecnologia.",
   },
   {
     path: "trajetoria",
@@ -55,7 +55,7 @@ const ROUTES = [
   {
     path: "contato",
     title: "Contato · Luis Ricardo Santos",
-    description: "Governança, IA, palestra, mentoria ou uma oportunidade: me conta o que você precisa.",
+    description: "Arquitetura, IA, palestra, mentoria ou uma oportunidade: me conta o que você precisa.",
   },
   {
     path: "terminal",

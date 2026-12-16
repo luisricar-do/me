@@ -12,13 +12,13 @@ const COMMAND = "cat ~/me.txt"
 
 const OUTPUT = [
   { kind: "accent", text: "# whoami" },
-  { kind: "out", text: "engenheiro que faz a governança rodar" },
+  { kind: "out", text: "dev que constrói sistemas com agentes de IA" },
   { kind: "muted", text: `${site.role} · ${site.company}` },
   { kind: "blank", text: "" },
   { kind: "accent", text: "# o que eu resolvo" },
-  { kind: "muted", text: "arquitetura de aplicação e integração" },
-  { kind: "muted", text: "LGPD, ISO e auditoria dentro da esteira" },
-  { kind: "muted", text: "IA com limite de autonomia" },
+  { kind: "muted", text: "arquitetura que aguenta crescer" },
+  { kind: "muted", text: "agentes no código, no deploy e no alerta" },
+  { kind: "muted", text: "cada agente com limite e com dono" },
 ]
 
 
