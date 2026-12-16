@@ -21,7 +21,7 @@ const channels = process.argv.slice(2).length
 
 async function main() {
   if (!CHROME) throw new Error("brand: Chrome não encontrado (defina CHROME_PATH)")
-  const browser = await puppeteer.launch({ executablePath: CHROME, args: ["--allow-file-access-from-files"] })
+  const browser = await puppeteer.launch({ executablePath: CHROME, args: ["--allow-file-access-from-files", "--no-sandbox"] })
   try {
     const page = await browser.newPage()
     for (const channel of channels) {
