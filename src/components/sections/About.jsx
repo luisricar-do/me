@@ -37,13 +37,14 @@ export function About() {
               lá, com um time de 8 pessoas.
             </p>
             <p className="text-pretty leading-relaxed text-muted">
-              No caminho escrevi código fullstack, fundei a área de DevOps, assumi o papel de
-              DPO e aprendi uma coisa: governança boa entra no desenho, não chega no fim como
-              checklist. Hoje aplico isso à IA, decidindo onde ela acelera o time e onde ela não
-              deve entrar.
+              No caminho escrevi muito código fullstack, fundei a área de DevOps, montei
+              monitoramento e deploy do zero e virei DPO. Hoje a pergunta que me ocupa é onde os
+              agentes de IA aceleram o time e onde eles não devem entrar. Segurança e controle
+              entram no desenho, não no fim como checklist.
             </p>
             <p className="text-pretty leading-relaxed text-muted">
-              Em paralelo, faço mestrado em IA na <span className="text-ink-soft">UNIFEI</span>,
+              Sou formado em Sistemas de Informação e faço mestrado em IA na{" "}
+              <span className="text-ink-soft">UNIFEI</span>,
               publiquei dois artigos no IEEE e mentoro times em hackathons, do Startup Weekend ao
               NASA Space Apps.
             </p>

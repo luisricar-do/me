@@ -1,9 +1,9 @@
 export const site = {
   name: "Luis Ricardo Santos",
-  tagline: "Governança · Engenharia · IA",
-  title: "Luis Ricardo Santos | Governança de TI e IA que roda",
+  tagline: "Arquitetura · Desenvolvimento · IA",
+  title: "Luis Ricardo Santos | Sistemas que escalam, com agentes de IA",
   description:
-    "Luis Ricardo Santos é Gerente de Governança de TI e IA e DPO na Tech for Humans. Transforma burocracia em ferramenta e processo que rodam, com IA quando ela ajuda.",
+    "Luis Ricardo Santos desenvolve sistemas, desenha arquiteturas que escalam e lidera times de tecnologia, com agentes de IA em cada etapa e alguém respondendo por cada um.",
   role: "Gerente de Governança de TI e IA",
   company: "Tech for Humans",
   email: "eu@luisr.com.br",
@@ -20,14 +20,14 @@ export function mailto(subject) {
 }
 
 /** Assunto do botão principal: a conversa que eu mais quero ter. */
-export const primarySubject = "Conversa sobre governança e IA"
+export const primarySubject = "Conversa sobre arquitetura e IA"
 
 /** Os motivos pelos quais alguém me escreve. */
 export const contactIntents = [
   {
-    id: "governanca",
-    label: "Governança e IA",
-    hint: "LGPD, ISO, processos e onde a IA entra",
+    id: "arquitetura",
+    label: "Arquitetura e IA",
+    hint: "Sistemas, escala e onde os agentes entram",
     subject: primarySubject,
   },
   {

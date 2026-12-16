@@ -29,7 +29,7 @@ export function Contact() {
           {...photoGuard}
         />
         <p className="text-pretty text-lg leading-relaxed text-ink-soft md:text-xl">
-          Governança, IA, uma palestra ou uma oportunidade. Escolha o motivo e o email já
+          Um sistema, IA, uma palestra ou uma oportunidade. Escolha o motivo e o email já
           sai com o assunto certo. Respondo pessoalmente.
         </p>
       </Reveal>
